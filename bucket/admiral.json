@@ -1,19 +1,19 @@
 {
-    "version": "0.20.0",
+    "version": "0.21.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/admiral-io/admiral-cli/releases/download/v0.20.0/admiral-v0.20.0_windows_x86_64.zip",
+            "url": "https://github.com/admiral-io/admiral-cli/releases/download/v0.21.0/admiral-v0.21.0_windows_x86_64.zip",
             "bin": [
-                "admiral-v0.20.0_windows_x86_64/admiral.exe"
+                "admiral-v0.21.0_windows_x86_64/admiral.exe"
             ],
-            "hash": "70be8f5f54580f77d081e857dd40260b9bc8afd85a0970949559551ba9a50b35"
+            "hash": "2691eaf4a55df82c2fc1e4d91b03c974e2dbab2123ffc9fe067d0818295f3ac0"
         },
         "arm64": {
-            "url": "https://github.com/admiral-io/admiral-cli/releases/download/v0.20.0/admiral-v0.20.0_windows_arm64.zip",
+            "url": "https://github.com/admiral-io/admiral-cli/releases/download/v0.21.0/admiral-v0.21.0_windows_arm64.zip",
             "bin": [
-                "admiral-v0.20.0_windows_arm64/admiral.exe"
+                "admiral-v0.21.0_windows_arm64/admiral.exe"
             ],
-            "hash": "311c4a9e1dc13f7f994e94dcb108830fc132427e9c4f286b76748a0213ed62a8"
+            "hash": "496d61723b5665c78c5e314e30bfe8121a842ac4363c88e2093f750d09420eeb"
         }
     },
     "homepage": "https://admiral.io",
